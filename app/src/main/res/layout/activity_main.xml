@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="¿Qué tan hombre eres según tu equipo?"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:paddingBottom="16dp"/>
+
+        <Button
+            android:id="@+id/btnChivas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Chivas"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnCruzAzul"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cruz Azul"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnToluca"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Toluca"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnAmerica"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="América"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnPumas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pumas"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnTigres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tigres"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnMonterrey"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Monterrey"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnSantos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Santos"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnPachuca"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pachuca"
+            android:layout_marginTop="8dp"/>
+
+        <Button
+            android:id="@+id/btnAtlas"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Atlas"
+            android:layout_marginTop="8dp"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="18sp"
+            android:gravity="center"
+            android:paddingTop="24dp"/>
+
+    </LinearLayout>
+</ScrollView>
